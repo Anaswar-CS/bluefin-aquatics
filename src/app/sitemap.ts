@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { guides, products } from "@/lib/data";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://bluefinaquatics.in";
+  const baseUrl = "https://bluefin-aquatics.vercel.app";
 
   const staticRoutes = [
     "",

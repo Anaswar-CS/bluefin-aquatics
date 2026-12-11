@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://bluefinaquatics.in/sitemap.xml",
+    sitemap: "https://bluefin-aquatics.vercel.app/sitemap.xml",
   };
 }

@@ -26,7 +26,7 @@ const inter = localFont({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://bluefinaquatics.in"),
+  metadataBase: new URL("https://bluefin-aquatics.vercel.app"),
   title: {
     default: `${siteConfig.storeName} | Ornamental Aquarium Fish Store in ${siteConfig.location}`,
     template: `%s | ${siteConfig.storeName}`,

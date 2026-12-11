@@ -1,5 +1,7 @@
 # BlueFin Aquatics — Ornamental Aquarium Fish Store
 
+**Live Demo:** https://bluefin-aquatics.vercel.app
+
 A modern, mobile-first Next.js (App Router) e-commerce website for an ornamental aquarium fish and aquascaping store. All products, categories, customer reviews, care guides, and store settings are stored in plain JSON files so the shop owner can update prices, stock, photos, and WhatsApp details without writing code.
 
 ## Folder Structure
