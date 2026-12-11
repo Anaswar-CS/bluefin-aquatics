@@ -1,0 +1,58 @@
+[
+  {
+    "slug": "freshwater",
+    "name": "Freshwater",
+    "description": "Vibrant community tetras, bettas, angelfish & dwarf cichlids",
+    "image": "/images/categories/freshwater.webp",
+    "badge": "Popular"
+  },
+  {
+    "slug": "marine",
+    "name": "Marine",
+    "description": "Reef-safe clownfish, tangs & peaceful saltwater beauties",
+    "image": "/images/categories/marine.webp",
+    "badge": "Reef Safe"
+  },
+  {
+    "slug": "goldfish-koi",
+    "name": "Goldfish & Koi",
+    "description": "Show-grade Oranda, Ranchu & imported Japanese Nishikigoi",
+    "image": "/images/categories/goldfish-koi.webp",
+    "badge": "Pond & Tank"
+  },
+  {
+    "slug": "exotic-imported",
+    "name": "Exotic Imported",
+    "description": "Quarantined Discus, Arowana & rare centerpiece specimens",
+    "image": "/images/categories/exotic-imported.webp",
+    "badge": "Rare Stock"
+  },
+  {
+    "slug": "live-plants",
+    "name": "Live Plants",
+    "description": "Algae-free Anubias, swords, moss & foreground carpets",
+    "image": "/images/categories/live-plants.webp",
+    "badge": "Snail Free"
+  },
+  {
+    "slug": "tanks",
+    "name": "Tanks",
+    "description": "Low-iron rimless aquariums & sleek nano desktop kits",
+    "image": "/images/categories/tanks.webp",
+    "badge": "Opti-Clear"
+  },
+  {
+    "slug": "filters-supplies",
+    "name": "Filters & Supplies",
+    "description": "Ultra-quiet canisters, planted LEDs & precision heaters",
+    "image": "/images/categories/filters-supplies.webp",
+    "badge": "2-Yr Warranty"
+  },
+  {
+    "slug": "fish-food",
+    "name": "Fish Food",
+    "description": "High-protein color-enhancing pellets & freeze-dried treats",
+    "image": "/images/categories/fish-food.webp",
+    "badge": "Fresh Batch"
+  }
+]

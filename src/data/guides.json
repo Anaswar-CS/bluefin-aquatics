@@ -1,0 +1,117 @@
+[
+  {
+    "slug": "starting-your-first-aquarium",
+    "title": "Starting Your First Aquarium: A Stress-Free Blueprint",
+    "category": "Beginner Setup",
+    "readTime": "5 min read",
+    "difficulty": "Beginner",
+    "summary": "Choose the right tank size, substrate, gentle filtration, and beginner-friendly hardy fish so your tank thrives from day one.",
+    "image": "/images/hero-planted-tank.webp",
+    "sections": [
+      {
+        "heading": "1. Bigger Tanks Are Actually Easier",
+        "body": "While small bowls look tempting, a 40–60 litre glass tank dilutes waste far better and keeps temperature and pH stable. More water volume gives you a forgiving buffer while you learn."
+      },
+      {
+        "heading": "2. Essential Gear Checklist",
+        "body": "You only need four reliable essentials: a quiet filter rated for 4–5× your tank volume per hour, a water conditioner to neutralize chlorine, a reliable thermometer, and an aquarium LED on a 6–8 hour timer."
+      },
+      {
+        "heading": "3. Rinse, Decorate & Fill Slowly",
+        "body": "Rinse inert gravel or aquasoil gently (or skip rinsing active aquasoil), place driftwood or smooth stones, anchor hardy live plants like Anubias or Java Fern, and pour dechlorinated water over a saucer so you don't disturb the layout."
+      }
+    ]
+  },
+  {
+    "slug": "nitrogen-cycle-explained",
+    "title": "Cycling a Tank: The 3-Step Nitrogen Cycle Guide",
+    "category": "Water Chemistry",
+    "readTime": "6 min read",
+    "difficulty": "Beginner",
+    "summary": "Why new tanks need beneficial bacteria before adding fish, how to test Ammonia/Nitrite/Nitrate, and how to finish cycling safely.",
+    "image": "/images/categories/filters-supplies.webp",
+    "sections": [
+      {
+        "heading": "1. What Is Tank Cycling?",
+        "body": "Fish waste produces toxic ammonia. Beneficial bacteria in your filter media convert Ammonia → Nitrite (still toxic) → Nitrate (safe in low levels and absorbed by live plants or weekly water changes)."
+      },
+      {
+        "heading": "2. How Long Does It Take?",
+        "body": "A fishless cycle typically takes 2–4 weeks. Adding bottled nitrifying bacteria and a few live plants can accelerate establishment. Never wash filter sponges under tap water — rinse them in removed tank water during water changes."
+      },
+      {
+        "heading": "3. Safe Readings Before Adding Fish",
+        "body": "Wait until Ammonia reads 0 ppm, Nitrite reads 0 ppm, and Nitrate is under 20 ppm. Stock gradually — introduce 3–5 small fish at a time so your biofilter adapts smoothly."
+      }
+    ]
+  },
+  {
+    "slug": "feeding-guide-and-nutrition",
+    "title": "Smart Feeding: How Much, How Often & Best Foods",
+    "category": "Daily Care",
+    "readTime": "4 min read",
+    "difficulty": "Beginner",
+    "summary": "Overfeeding is the #1 cause of cloudy water and algae. Learn the 2-minute rule and how to pair pellets with frozen or freeze-dried treats.",
+    "image": "/images/categories/fish-food.webp",
+    "sections": [
+      {
+        "heading": "1. The Two-Minute Rule",
+        "body": "Feed only what your fish eagerly finish within 90–120 seconds, once or twice daily. Any food sinking uneaten into gravel rots into ammonia and fuels algae blooms."
+      },
+      {
+        "heading": "2. Match Food to Mouth & Zone",
+        "body": "Surface swimmers like Bettas prefer floating micro-pellets, mid-water Cardinals thrive on slow-sinking granules, and bottom dwellers need sinking wafers after lights dim."
+      },
+      {
+        "heading": "3. One Fasting Day a Week",
+        "body": "Giving adult tropical fish one light fasting day per week supports healthy digestion and prevents swim-bladder bloating—especially for fancy Goldfish and Bettas."
+      }
+    ]
+  },
+  {
+    "slug": "common-fish-diseases-prevention",
+    "title": "Spotting & Preventing Common Aquarium Diseases",
+    "category": "Fish Health",
+    "readTime": "6 min read",
+    "difficulty": "Intermediate",
+    "summary": "Recognize Ich (white spot), fin rot, and velvet early, and why BlueFin's 14-day quarantine keeps your main display protected.",
+    "image": "/images/store-quarantine.webp",
+    "sections": [
+      {
+        "heading": "1. Prevention Starts With Quarantine",
+        "body": "Every fish at BlueFin Aquatics undergoes a 14-day copper-free observation and parasite screening before listing. At home, still drip-acclimate calmly in dim lighting to prevent transport stress."
+      },
+      {
+        "heading": "2. Early Warning Signs",
+        "body": "Watch for clamped fins, flashing (rubbing against rocks), white salt-like specks (Ich), or ragged opaque fin edges (Fin Rot). Clean water and a 30% water change are always step one."
+      },
+      {
+        "heading": "3. Treating Safely Around Plants & Shrimp",
+        "body": "Never dose copper or harsh dyes directly into a planted or invertebrate tank. Move affected fish to a bare hospital tub with an airstone and heater before medicating."
+      }
+    ]
+  },
+  {
+    "slug": "choosing-compatible-tank-mates",
+    "title": "Choosing Compatible Fish: Peaceful Community Pairing",
+    "category": "Stocking Advice",
+    "readTime": "5 min read",
+    "difficulty": "Beginner",
+    "summary": "Pair top, mid, and bottom dwellers with matching water temperatures and temperaments for a calm, colourful living ecosystem.",
+    "image": "/images/categories/freshwater.webp",
+    "sections": [
+      {
+        "heading": "1. Match Temperature & Water Type First",
+        "body": "Never mix coldwater Goldfish (18–22 °C) with tropical Bettas or Tetras (24–27 °C), and keep freshwater and marine species strictly in their own dedicated setups."
+      },
+      {
+        "heading": "2. Respect Fin-Nippers & Mouth Size",
+        "body": "Rule of thumb: if a fish fits into another fish's mouth, it will eventually become food. Avoid pairing long-finned Angelfish or Bettas with active fin-nippers."
+      },
+      {
+        "heading": "3. Schooling Fish Need Groups",
+        "body": "Cardinal Tetras and Cherry Barbs feel safe and show their brightest neon colours in groups of 6 or more. Lone schooling fish turn shy and stressed."
+      }
+    ]
+  }
+]

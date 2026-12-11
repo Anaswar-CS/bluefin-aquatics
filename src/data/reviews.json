@@ -1,0 +1,62 @@
+[
+  {
+    "id": "rev-1",
+    "name": "Arjun Menon",
+    "city": "Ernakulam, Kerala",
+    "rating": 5,
+    "fishPurchased": "Red Turquoise German Discus",
+    "comment": "My pair of German Discus arrived double-bagged with pure oxygen and a heat-insulated liner. They were eating bloodworms within two hours of acclimation!",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  {
+    "id": "rev-2",
+    "name": "Meera Nair",
+    "city": "Bengaluru, Karnataka",
+    "rating": 5,
+    "fishPurchased": "Royal Blue Halfmoon Betta",
+    "comment": "The finnage on this Betta looks even better than the studio photo. BlueFin's WhatsApp team checked my tank parameters before shipping — genuinely caring staff.",
+    "date": "2026-11-19",
+    "verified": true
+  },
+  {
+    "id": "rev-3",
+    "name": "Rohan Deshmukh",
+    "city": "Pune, Maharashtra",
+    "rating": 5,
+    "fishPurchased": "Cardinal Tetra (Pack of 6)",
+    "comment": "All 6 Cardinals arrived bright, active, and zero casualties. Packaging is next level compared to regular local fish stores.",
+    "date": "2026-11-10",
+    "verified": true
+  },
+  {
+    "id": "rev-4",
+    "name": "Sneha Krishnan",
+    "city": "Chennai, Tamil Nadu",
+    "rating": 5,
+    "fishPurchased": "Ocellaris Clownfish Pair",
+    "comment": "First time ordering marine fish online and I was nervous, but the live arrival guarantee and step-by-step drip acclimation card made it effortless.",
+    "date": "2026-10-30",
+    "verified": true
+  },
+  {
+    "id": "rev-5",
+    "name": "Vikramaditya Rao",
+    "city": "Hyderabad, Telangana",
+    "rating": 4,
+    "fishPurchased": "Rimless Opti-Clear Aquarium (60L)",
+    "comment": "Crystal clear glass joints and spotless silicone work. Arrived in a heavy foam wooden crate without a single scratch.",
+    "date": "2026-10-18",
+    "verified": true
+  },
+  {
+    "id": "rev-6",
+    "name": "Ananya Iyer",
+    "city": "Thrissur, Kerala",
+    "rating": 5,
+    "fishPurchased": "Kohaku Japanese Koi",
+    "comment": "Crisp hi-white skin and deep scarlet pattern on our Kohaku. Settled right into our courtyard pond and hand-feeds already.",
+    "date": "2026-10-05",
+    "verified": true
+  }
+]

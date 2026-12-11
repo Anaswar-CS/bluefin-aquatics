@@ -1,0 +1,27 @@
+{
+  "storeName": "BlueFin Aquatics",
+  "tagline": "Ornamental Aquarium Fish & Aquascaping Studio",
+  "location": "Kochi, Kerala, India",
+  "currencySymbol": "₹",
+  "freeDeliveryThreshold": 1499,
+  "whatsappNumber": "919876543210",
+  "phone": "+91 98765 43210",
+  "email": "hello@bluefinaquatics.in",
+  "address": "42 Marine Drive Boulevard, Panampilly Nagar, Kochi, Kerala 682036",
+  "openingHours": [
+    { "days": "Mon – Sat", "hours": "9:30 AM – 8:30 PM" },
+    { "days": "Sunday", "hours": "10:30 AM – 7:00 PM" }
+  ],
+  "dailyBanner": {
+    "enabled": true,
+    "badge": "New Arrivals",
+    "text": "New arrivals this week: Imported German Discus, Kohaku Koi & Purple Firefish — quarantined & feeding!",
+    "linkText": "Shop New Arrivals",
+    "linkHref": "/shop?sort=new"
+  },
+  "social": {
+    "instagram": "https://instagram.com/bluefinaquatics",
+    "facebook": "https://facebook.com/bluefinaquatics"
+  },
+  "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3929.5515!2d76.2929!3d9.9612!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b0872c7!2sPanampilly%20Nagar%2C%20Kochi%2C%20Kerala!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+}
